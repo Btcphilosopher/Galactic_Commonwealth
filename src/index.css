@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Artistic Flair colors directly integrated! */
+  --color-gal-gray-950: #050608; /* Deep black space canvas */
+  --color-gal-gray-900: #0a0c12; /* Very dark headers */
+  --color-gal-gray-800: #07090f; /* Secondary panels & sidebars */
+  --color-gal-gray-700: #2d333d; /* Accent charcoal-like border */
+
+  /* Map standard colors to the design's specific cyberpunk palette to auto-theme all components */
+  --color-emerald-50: #e6fffa;
+  --color-emerald-100: #ccfff5;
+  --color-emerald-200: #99ffeb;
+  --color-emerald-300: #66ffe2;
+  --color-emerald-400: #00ffd1; /* Bright glowing cyan */
+  --color-emerald-500: #00ffd1; /* Bright glowing cyan */
+  --color-emerald-600: #00bfd1;
+  --color-emerald-700: #0099ab;
+  --color-emerald-800: #007685;
+  --color-emerald-900: #004c57;
+  --color-emerald-950: #051a1d;
+
+  --color-teal-450: #00ffd1;
+  --color-teal-400: #00ffd1;
+  --color-teal-500: #00ffd1;
+
+  --color-red-400: #ff3d00; /* Neon red/orange alert */
+  --color-red-500: #ff3d00; /* Neon red/orange alert */
+  --color-red-600: #cc3100;
+
+  --color-orange-400: #ff3d00;
+  --color-orange-500: #ff3d00;
+
+  --color-gal-emerald-500: #00ffd1;
+  --color-gal-emerald-400: #00ffd1;
+  --color-gal-orange: #ff3d00;
+  --color-gal-slate: #8892b0;
+  --color-gal-slate-dark: #2d333d;
+  --color-gal-frame-bg: #1a1c23;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-gal-gray-950);
+    color: #e0e6ed;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    position: relative;
+  }
+}
+
+/* Custom scrollbars for the high-tech terminal feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c12;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d333d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ffd1;
+}
+
+/* Background grid pattern */
+.artistic-grid-overlay {
+  background-image: radial-gradient(#8892b0 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+
+.glow-cyan-glow {
+  box-shadow: 0 0 10px rgba(0, 255, 209, 0.2), inset 0 0 15px rgba(0, 255, 209, 0.05);
+}
+
+.glow-cyan-glowing {
+  box-shadow: 0 0 15px rgba(0, 255, 209, 0.35);
+}
